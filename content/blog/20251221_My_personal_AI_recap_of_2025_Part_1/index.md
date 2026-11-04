@@ -20,7 +20,7 @@ This period sparked a personal transformation that is still ongoing—one that h
 
 > [Vibe coding has turned senior devs into 'AI babysitters', but they say it's worth it (TechCrunch)](https://techcrunch.com/2025/09/14/vibe-coding-has-turned-senior-devs-into-ai-babysitters-but-they-say-its-worth-it/)
 
-Professionally, I transitioned from Data Scientist to AI Solution Consultant at breakneck speed. The efficiency with which my team and I can now develop solutions for other departments was previously unthinkable. However, we've also learned that AI is not a "magic bullet." Success still requires the experience and foundational understanding of professional software development.
+Professionally, I transitioned from Data Platform Engineer to AI Solution Consultant at breakneck speed. The efficiency with which my team and I can now develop solutions for other departments was previously unthinkable. However, we've also learned that AI is not a "magic bullet." Success still requires the experience and foundational understanding of professional software development.
 
 ## Reflections on the AI Era
 
@@ -104,7 +104,7 @@ Another lightweight Obsidian plugin. I found existing "Copilot" integrations too
 
 [Prefect](https://github.com/PrefectHQ/prefect) is a Python-based workflow orchestration tool that I use for various "little helpers." Here are some of my most important flows:
 
-- **Web Monitor:** Scans my children's elementary school website using [crawl4ai](https://github.com/unclecode/crawl4ai) and sends updates to our family chat. It also saves the school's calendar as a Markdown file in my Obsidian vault.
+- **Web Monitor:** Scans my daughter's elementary school website using [crawl4ai](https://github.com/unclecode/crawl4ai) and sends updates to our family chat. It also saves the school's calendar as a Markdown file in my Obsidian vault.
 - **Syncthing Monitor:** Monitors my Syncthing directory pairs for errors.
 - **Contact Sync:** My contacts are stored as individual Markdown notes in Obsidian with metadata (frontmatter). A Python script synchronizes these bi-directionally with my Google account.
 - **Calendar Dashboard:** Retrieves various ICS calendars to create a daily appointment list for my Obsidian dashboard. It also automatically cleans up completed tasks in my vault.
