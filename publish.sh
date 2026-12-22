@@ -29,5 +29,11 @@ if [[ $# -eq 0 ]]; then
     exit 1
 fi
 
+# uv provides the Python dependencies from requirements.txt
+if ! command -v uv >/dev/null 2>&1; then
+    echo "❌ Error: uv not found. Install it with: brew install uv"
+    exit 1
+fi
+
 # Run the Python script with all arguments
-python3 "$PUBLISH_SCRIPT" "$@"
+uv run --no-project --with-requirements "$SCRIPT_DIR/requirements.txt" python "$PUBLISH_SCRIPT" "$@"
