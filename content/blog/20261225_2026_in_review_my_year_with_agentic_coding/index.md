@@ -80,6 +80,6 @@ Writing code has become cheap. Judgment, curiosity, and collaboration have not.
 
 ## References
 
-[1] ZDF livestream clip with Prof. Dr. Dennis-Kenji Kipker: <https://www.youtube.com/watch?v=r38bVrO3l10>
-[2] https://github.com/getarcaneapp/arcane
+[1] ZDF livestream clip with Prof. Dr. Dennis-Kenji Kipker: <https://www.youtube.com/watch?v=r38bVrO3l10>  
+[2] https://github.com/getarcaneapp/arcane  
 [3] https://www.oneusefulthing.org/p/the-organizational-ai-gap
