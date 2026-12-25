@@ -10,3 +10,7 @@ hugo_stats.json
 /themes/
 
 .env
+
+# Python virtual environment
+.venv/
+__pycache__/

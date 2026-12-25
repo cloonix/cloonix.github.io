@@ -1,6 +1,10 @@
-# Dependencies for publish-blog-post.py
+# Python dependencies for publish-blog-post.py and bookmarks.py
 # Image processing (resize, optimize)
 Pillow>=12.0.0
 
 # YAML front matter parsing
 PyYAML>=6.0.3
+
+# Linkding API access (bookmarks.py)
+requests>=2.32.0
+python-dotenv>=1.0.0
