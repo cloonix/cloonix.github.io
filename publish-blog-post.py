@@ -35,6 +35,25 @@ IMAGE_PATTERN = r'!\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)'
 FRONTMATTER_PATTERN = r'^---\s*\n(.*?)\n---\s*\n(.*)$'
 DATE_FORMAT_ISO = "%Y-%m-%dT%H:%M:%SZ"
 DATE_FORMAT_DISPLAY = '%Y-%m-%d %H:%M UTC'
+REFERENCES_HEADING_PATTERN = r'^#{1,6}\s+references\s*$'
+REFERENCE_ENTRY_PATTERN = r'^\[\d+\](?!:)'
+
+
+def add_reference_line_breaks(body):
+    """Add hard line breaks between consecutive [n] entries under References"""
+    lines = body.split('\n')
+    in_references = False
+    
+    for i, line in enumerate(lines[:-1]):
+        if re.match(r'^#{1,6}\s', line):
+            in_references = bool(re.match(REFERENCES_HEADING_PATTERN, line, re.IGNORECASE))
+        elif (in_references
+              and re.match(REFERENCE_ENTRY_PATTERN, line)
+              and re.match(REFERENCE_ENTRY_PATTERN, lines[i + 1])
+              and not line.endswith('\\')):
+            lines[i] = line.rstrip() + '  '
+    
+    return '\n'.join(lines)
 
 
 class FrontmatterValidator:
@@ -775,6 +794,8 @@ class BlogPublisher:
         updated_body, image_count, image_renames = self.process_images(
             draft_path.parent, body, post_slug, post_bundle_dir, is_already_published
         )
+        
+        updated_body = add_reference_line_breaks(updated_body)
         
         # Write Hugo content
         hugo_content = FrontmatterParser.create_markdown(front_matter, updated_body)
