@@ -2,7 +2,7 @@ title = "Claus' Blog"
 baseURL = "https://blog.cmmx.de"
 timeZone = "Europe/Berlin"
 copyright = "Claus Malter"
-languageCode = "en-us"
+locale = "en-us"
 
 enableEmoji = true
 enableRobotsTXT = true

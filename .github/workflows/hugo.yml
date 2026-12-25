@@ -77,7 +77,7 @@ jobs:
     needs: [check-scheduled-posts]
     if: needs.check-scheduled-posts.outputs.has_posts == 'true' || github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     env:
-      HUGO_VERSION: 0.128.0
+      HUGO_VERSION: 0.173.0
     steps:
       - name: Install Hugo CLI
         run: |
