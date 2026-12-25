@@ -27,14 +27,16 @@ buildDrafts = false   # Don't publish posts with draft: true
 
 [pagination]
   disableAliases = false
-  pagerSize = 3
+  pagerSize = 6
   path = 'page'
 
 [params]
   description = "Tech stack: Coffee, Code, Curiosity"
   favicon = "images/favicon.png"
-  subtitle = "Made with Hugo and ❤️"
-  dateFormat = "2006-01-02"
+  prompt = "claus@blog"
+  subtitle = "Coffee, Code, Curiosity"
+  footerText = "Made with Hugo and ❤️"
+  dateFmt = "2006-01-02"
   mainSections = ['blog' ]
   showContactFooter = true
 

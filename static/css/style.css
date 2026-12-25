@@ -3,14 +3,14 @@ html {
 }
 
 :root {
-    --h3color: #ff79c6;
-    --h1color: #50fa7b;
-    --h2color: #ffb86c;
+    --h3color: #d995bd;
+    --h1color: #7fd99a;
+    --h2color: #e0b080;
     --bgcolor: #292929;
-    --fontcolor: white;
+    --fontcolor: #d4d4d4;
     --linkcolor: #55bbff;
     --visitedcolor: #5bf;
-    --precolor: #ffffff;
+    --precolor: #e0e0e0;
     --prebgcolor: #494949;
     --fontsize: 15px;
     --codesize: 13px;
@@ -147,7 +147,7 @@ article {
 }
 
 .highlight pre {
-    color: var(--precolor);
+    color: var(--precolor) !important; /* beats Hugo's inline highlight colour */
     background: var(--prebgcolor);
     font-size: var(--codesize); 
     line-height: 1.5;
@@ -188,17 +188,54 @@ footer {
     margin: 40px 0;
 }
 
+header {
+    margin-bottom: 12px;
+}
+
 header a:link {
     text-decoration: none;
     font-style: normal;
 }
 
+.prompt {
+    font-size: 1.4em;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.prompt a:link,
+.prompt a:visited,
+.prompt a:active {
+    color: var(--h1color);
+}
+
+.prompt .prompt-path {
+    color: #999999;
+}
+
+.prompt-cursor {
+    display: inline-block;
+    width: 0.6em;
+    height: 3px;
+    vertical-align: baseline;
+    background: var(--h1color);
+}
+
+.tagline {
+    display: inline-block;
+    font-size: 0.72em;
+    color: var(--fontcolor);
+}
+
 nav {
-    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+    margin-top: 24px;
 }
 
 nav a {
-    margin-right: 15px;
+    white-space: nowrap;
     font-size: 0.9em;
 }
 
